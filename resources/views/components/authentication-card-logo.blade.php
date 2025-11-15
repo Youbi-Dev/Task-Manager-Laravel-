@@ -1,0 +1,1 @@
+<img src="{{ asset('image/slazzer-preview-9m1x4-dark.png') }}" style="max-width: 300px;"></img>
